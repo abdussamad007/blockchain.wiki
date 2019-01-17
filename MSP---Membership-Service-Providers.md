@@ -22,3 +22,5 @@ Certificate Authority is a pluggable module so one can use the Fabric-CA or any 
 This certificate is similar to the one we use for the secure http connection for https. so you can explore how this certificates are implemented.
 There are many external organisation (e.g https://www.globalsign.com) who provide the certificates.
 
+Node SDK is to interact with Hyperledger Fabric CA . A separate **NODE JS **package is provided, fabric-ca-client, to interact with the fabric-ca to manage user certificates.
+For application developer documentations, please visit https://fabric-sdk-node.github.io/
